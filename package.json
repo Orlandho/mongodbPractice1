@@ -1,0 +1,22 @@
+{
+  "name": "mongodb-practice-1",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Entorno local de práctica con MongoDB 8.0 en Docker y driver oficial de Node.js",
+  "type": "module",
+  "engines": {
+    "node": ">=22.24.0"
+  },
+  "scripts": {
+    "db:up": "docker compose up -d --wait",
+    "db:down": "docker compose down",
+    "db:reset": "docker compose down -v",
+    "db:logs": "docker compose logs -f mongodb",
+    "db:shell": "node scripts/shell.mjs",
+    "verify": "node --env-file=.env scripts/verify-connection.mjs",
+    "test": "node --env-file=.env --test"
+  },
+  "dependencies": {
+    "mongodb": "^8.0.0"
+  }
+}

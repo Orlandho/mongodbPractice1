@@ -1,0 +1,14 @@
+# Dependencias
+node_modules/
+.venv/
+
+# Secretos y entorno local
+.env
+.env.*
+!.env.example
+
+# Logs y archivos temporales
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db
