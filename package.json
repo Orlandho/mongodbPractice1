@@ -14,6 +14,7 @@
     "db:logs": "docker compose logs -f mongodb",
     "db:shell": "node scripts/shell.mjs",
     "verify": "node --env-file=.env scripts/verify-connection.mjs",
+    "ex:01": "node --env-file=.env exercises/01-crud/run.mjs",
     "test": "node --env-file=.env --test"
   },
   "dependencies": {
