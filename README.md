@@ -47,4 +47,5 @@ Entorno 100% local para practicar con **MongoDB 8.0** (vía Docker Compose) y el
 | `npm run db:logs` | Muestra los registros del servidor MongoDB |
 | `npm run verify` | Comprueba ping, versión del servidor y lectura/escritura en una BD `_test` |
 | `npm run ex:01` | Ejecuta el repaso rápido de CRUD en `practice_crud_test.products` |
+| `npm run ex:02` | Ejecuta el ejercicio de modelado de documentos en `practice_modeling_test` |
 | `npm test` | Ejecuta las pruebas de integración locales con `node --test` |
